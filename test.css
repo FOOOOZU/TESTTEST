@@ -1,0 +1,28 @@
+@import urL("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+    font-family: "inter", serif;
+    max-width: 640px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+h2 {
+    padding-top: 16px;
+}
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 10px;
+}
+.tip {
+    background-color: #f2f8f1;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
